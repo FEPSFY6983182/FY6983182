@@ -243,6 +243,7 @@ h3[id] {
       <br>
 - Is made of high-melting-point armour materials like tungsten and (less commonly) beryllium to survive the intense heat fluctuations and particle erosion of the contained plasma <a id="cite-ITER1" href="#ref-ITER">
 (ITER, July 16 2024)</a>.
+</p>
         <br>
       <b>Breeding blanket</b>
       <br>
@@ -251,30 +252,44 @@ h3[id] {
           <img src="images.jpg" alt="Diagram of the breeding blankets in a tokamak">
         </div>
         <figcaption>
-          Fig 4 - diagram  of the breeding blankets in a tokamak, Image credit: Alessandro Tassone, ResearchGate, <a href="https://www.researchgate.net/figure/Dual-Coolant-Lithium-Lead-blanket-US-13_fig4_334050597">source</a>
+          Fig 3 - diagram  showing the section of a breeding blanket in a tokamak, Image credit: Alessandro Tassone, ResearchGate, <a href="https://www.researchgate.net/figure/Dual-Coolant-Lithium-Lead-blanket-US-13_fig4_334050597">source</a>
         </figcaption>
       </figure>
+  <p class="ex1" id="Blanket_InText3">
 -	Fusion reactors run on the hydrogen isotopes deuterium and tritium. Deuterium is easy to obtain but natural tritium “is extremely rare in nature” <a id="cite-C" href="#ref-COLUMBIA">
 (Columbia fusion centre, 2026)</a> and has a short 12.3-year half-life, so it is scarce. 
         To produce the tritium fuel, high-energy fusion neutrons collide with “lithium-containing material to breed tritium and shield the magnets and other components from outgoing neutrons”<a id="cite-C2" href="#ref-COLUMBIA">(Columbia fusion centre, 2026)</a>
-        <br>
+  </p>
+    <br>
       <b>Divertor</b>
       <br>
+    <figure class="tokamak-figure">
+        <div class="figure-image-wrap">
+          <img src="divertor_metal_overview.jpg.webp"
+               alt="Diagram of the divertor in a tokamak">
+        </div>
+        <figcaption>
+          Fig 4 - diagram of the divertor inside of the ITER tokamak, image credit: ITER-Divertor (2026)<a href="https://www.iter.org/machine/divertor">Source</a>
+        </figcaption>
+      </figure>
+   <p class="ex1" id="Blanket_InText4">
 -	The part of the blanket that absorbs the kinetic energy of the neutrons and converts it into high-temperature heat
       which is transferred away by the coolants the drive the electricity-generating turbines <a id="cite-ITER2" href="#ref-ITER">
  (ITER, july 2024)</a>, <a id="cite-nature" href="#ref-nature">(nature index, 2026)</a>.
-       <br>
+ <br>
       <b>Radiation Shield Blocks</b>
       <br>
+       </p>
   <figure class="tokamak-figure">
         <div class="figure-image-wrap">
           <img src="detail_view_on_blkt_module_02_n5zsbz_v1_0-copy_with_border.jpg.webp"
                alt="Diagram of the radiation blocks in a tokamak">
         </div>
         <figcaption>
-          Fig 4 - diagram  of the radiation shield block of a tokamak, Image credit:<a href="https://www.iter.org/machine/blanket">Blanket. (2024, July 16). ITER - the Way to New Energy.</a>
+          Fig 5 - diagram  of the radiation shield block of a tokamak, Image credit:<a href="https://www.iter.org/machine/blanket">Blanket. (2024, July 16). ITER - the Way to New Energy.</a>
         </figcaption>
       </figure>
+   <p class="ex1" id="Blanket_InText4">
 -	Made from high-grade stainless steel. Acts as a heavy barrier to protect the vacuum vessel walls and the extremely 
       sensitive superconductor magnets from neutron bombardment and heat stress<a id="cite-lui" href="#ref-lui">(Luigi candido, et. al, march 2025)</a><a id="cite-ITER3" href="#ref-ITER">
 (ITER, july 2024)</a>
@@ -743,10 +758,12 @@ Verify Last Modified Time
     const IntroductionCount = displayWordCount("Introduction_InText");
     const AnalysisCount = displayWordCount("Blanket_InText");
     const AnalysisCount2 = displayWordCount("Blanket_InText2");
+    const AnalysisCount3 = displayWordCount("Blanket_InText3");
+    const AnalysisCount4 = displayWordCount("Blanket_InText4");
     const MagCount = displayWordCount("Magnetic_InText");
     const ConcCount = displayWordCount("Conclusion_InText");
     // Calculate the sum of all selected sections
-    const totalWordCount = IntroductionCount + AnalysisCount + AnalysisCount2 + MagCount + ConcCount + NeutralCount + CryostatCount;
+    const totalWordCount = IntroductionCount + AnalysisCount + AnalysisCount2 + AnalysisCount3 + AnalysisCount4 + MagCount + ConcCount + NeutralCount + CryostatCount;
     // Display the total word count
     document.getElementById("totalWordCount").innerText = `Total word count: ${totalWordCount}`;
   }
