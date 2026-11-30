@@ -95,6 +95,7 @@ h3[id] {
   </style>
  
   <style>
+
     p.ex1 { 
       margin-left: 100px;
       margin-right: 250px
@@ -245,7 +246,9 @@ h3[id] {
 (ITER, July 16 2024)</a>.
 </p>
         <br>
-      <b>Breeding blanket</b>
+<p class="ex1" id="BB">
+  <b>Breeding blanket</b>
+</p>
       <br>
       <figure class="tokamak-figure">
         <div class="figure-image-wrap">
@@ -261,7 +264,9 @@ h3[id] {
         To produce the tritium fuel, high-energy fusion neutrons collide with “lithium-containing material to breed tritium and shield the magnets and other components from outgoing neutrons”<a id="cite-C2" href="#ref-COLUMBIA">(Columbia fusion centre, 2026)</a>
   </p>
     <br>
+  <p class="ex1" id="DIV">
       <b>Divertor</b>
+  </p>
       <br>
     <figure class="tokamak-figure">
         <div class="figure-image-wrap">
@@ -277,9 +282,11 @@ h3[id] {
       which is transferred away by the coolants the drive the electricity-generating turbines <a id="cite-ITER2" href="#ref-ITER">
  (ITER, july 2024)</a>, <a id="cite-nature" href="#ref-nature">(nature index, 2026)</a>.
  <br>
+   </p>
+     <p class="ex1" id="RSB">
       <b>Radiation Shield Blocks</b>
+      </p>
       <br>
-       </p>
   <figure class="tokamak-figure">
         <div class="figure-image-wrap">
           <img src="detail_view_on_blkt_module_02_n5zsbz_v1_0-copy_with_border.jpg.webp"
@@ -760,10 +767,13 @@ Verify Last Modified Time
     const AnalysisCount2 = displayWordCount("Blanket_InText2");
     const AnalysisCount3 = displayWordCount("Blanket_InText3");
     const AnalysisCount4 = displayWordCount("Blanket_InText4");
+    const RSBCount = displayWordCount("RSB");
+    const DIVCount = displayWordCount("DIV");
+    const BBCount = displayWordCount("BB");
     const MagCount = displayWordCount("Magnetic_InText");
     const ConcCount = displayWordCount("Conclusion_InText");
     // Calculate the sum of all selected sections
-    const totalWordCount = IntroductionCount + AnalysisCount + AnalysisCount2 + AnalysisCount3 + AnalysisCount4 + MagCount + ConcCount + NeutralCount + CryostatCount;
+    const totalWordCount = IntroductionCount + AnalysisCount + AnalysisCount2 + AnalysisCount3 + AnalysisCount4 + BB + RSB + DIV + MagCount + ConcCount + NeutralCount + CryostatCount;
     // Display the total word count
     document.getElementById("totalWordCount").innerText = `Total word count: ${totalWordCount}`;
   }
