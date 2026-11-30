@@ -238,7 +238,7 @@ h3[id] {
 })();
 </script>
   <hr>
-  <p class="ex1" id"FW">
+  <p class="ex1" id="FW">
        <b>First wall</b>
     <hr>
       <br>
@@ -315,7 +315,7 @@ h3[id] {
           Fig 5 - diagram  of the radiation shield block of a tokamak, Image credit:<a href="https://www.iter.org/machine/blanket">Blanket. (2024, July 16). ITER - the Way to New Energy.</a>
         </figcaption>
       </figure>
-   <p class="ex1" id="Blanket_InText4">
+   <p class="ex1" id="Blanket_InText5">
 -	Made from high-grade stainless steel. Acts as a heavy barrier to protect the vacuum vessel walls and the extremely 
       sensitive superconductor magnets from neutron bombardment and heat stress<a id="cite-lui" href="#ref-lui">(Luigi candido, et. al, march 2025)</a><a id="cite-ITER3" href="#ref-ITER">
 (ITER, july 2024)</a>
@@ -469,7 +469,7 @@ function animate(now){requestAnimationFrame(animate);const dt=Math.min((now-last
         15 million degrees Celsius <a id="cite-IRE" href="#ref-IRE">(Irena Chatzis, Matteo  Barbino, may 2021)</a> due to the massive gravitational force of stars exerting extra pressure to carry out fusion.
       <br>
         On Earth, our gravity is much lower, so fusion reactors must produce immense temperatures of up to 150 million ˚C 
-        to compensate for the reduced atmospheric pressure (US fusion energy, November 2021). 
+        to compensate for the reduced atmospheric pressure <a id="cite-fusion" href="#ref-fusion">(US fusion energy, November 2021).</a> 
         Neutral beam Injection Is one of the processes used to heat up the fuel to initiate the fusion reaction.
         How it works:
     </p>
@@ -681,9 +681,10 @@ setStage(1);showTemperature(roomK);requestAnimationFrame(animate);
 </p>
       <hr>
       <br>
-      <p id="ref-%">
+      <p id="ref-fusion">
     US Fusion Energy. The science of fusion. (n.d.).  
         <a href="https://usfusionenergy.org/science-fusion">link</a>
+        <a href="#cite-fusion">back to citation</a>
       <hr>
   <p id="ref-VA">
      Vaghela, H., Lakhera, V. J., & Sarkar, B. (2021). Forced flow cryogenic cooling in fusion devices: A review. Heliyon, 7(1), e06053.
@@ -787,6 +788,7 @@ Verify Last Modified Time
     const AnalysisCount2 = displayWordCount("Blanket_InText2");
     const AnalysisCount3 = displayWordCount("Blanket_InText3");
     const AnalysisCount4 = displayWordCount("Blanket_InText4");
+    const AnalysisCount5 = displayWordCount("Blanket_InText5");
     const RSBCount = displayWordCount("RSB");
     const DIVCount = displayWordCount("DIV");
     const BBCount = displayWordCount("BB");
@@ -794,7 +796,7 @@ Verify Last Modified Time
     const MagCount = displayWordCount("Magnetic_InText");
     const ConcCount = displayWordCount("Conclusion_InText");
     // Calculate the sum of all selected sections
-    const totalWordCount = IntroductionCount + AnalysisCount + AnalysisCount2 + AnalysisCount3 + AnalysisCount4 + FW + BB + RSB + DIV + MagCount + ConcCount + NeutralCount + CryostatCount;
+    const totalWordCount = IntroductionCount + AnalysisCount + AnalysisCount2 + AnalysisCount3 + AnalysisCount4 + AnalysisCount5 + FWCount + BBCount + RSBCount + DIVCount + MagCount + ConcCount + NeutralCount + CryostatCount;
     // Display the total word count
     document.getElementById("totalWordCount").innerText = `Total word count: ${totalWordCount}`;
   }
