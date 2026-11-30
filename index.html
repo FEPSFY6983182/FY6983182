@@ -237,9 +237,11 @@ h3[id] {
   requestParallaxUpdate();
 })();
 </script>
-<p class="ex1" id="Blanket_InText2">
+<p class="ex1" id"FW">
        <b>First wall</b>
       <br>
+</p>
+  <p class="ex1" id="Blanket_InText2">
 -	The exposed part of the inside of the core.
       <br>
 - Is made of high-melting-point armour materials like tungsten and (less commonly) beryllium to survive the intense heat fluctuations and particle erosion of the contained plasma <a id="cite-ITER1" href="#ref-ITER">
@@ -770,10 +772,11 @@ Verify Last Modified Time
     const RSBCount = displayWordCount("RSB");
     const DIVCount = displayWordCount("DIV");
     const BBCount = displayWordCount("BB");
+    const FWCount = displayWordCount("FW");
     const MagCount = displayWordCount("Magnetic_InText");
     const ConcCount = displayWordCount("Conclusion_InText");
     // Calculate the sum of all selected sections
-    const totalWordCount = IntroductionCount + AnalysisCount + AnalysisCount2 + AnalysisCount3 + AnalysisCount4 + BB + RSB + DIV + MagCount + ConcCount + NeutralCount + CryostatCount;
+    const totalWordCount = IntroductionCount + AnalysisCount + AnalysisCount2 + AnalysisCount3 + AnalysisCount4 + FW + BB + RSB + DIV + MagCount + ConcCount + NeutralCount + CryostatCount;
     // Display the total word count
     document.getElementById("totalWordCount").innerText = `Total word count: ${totalWordCount}`;
   }
