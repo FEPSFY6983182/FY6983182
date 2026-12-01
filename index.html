@@ -417,7 +417,7 @@ const stages=[
  {title:'Pump-down and vacuum generation',copy:'Roughing pumps remove most of the gas from the large cryostat volume,(energy encyclopedia, 2026).',notice:'gas is drawn toward the roughing pump.',start:300,end:170,reference:'Rough vacuum',duration:7000},
  {title:'High-vacuum transition',copy:'High-speed turbomolecular and cryogenic pump arrays drive the system down to an ultra-high vacuum pressure of 1× 10⁻⁴ Pascals (one-billionth of normal atmospheric pressure) (ITER, 2026).',notice:'nearly all remaining gas is drawn toward the vacuum pump.',start:170,end:6,reference:'High vacuum',duration:7000},
  {title:'Thermal shielding',copy:'Gaseous helium flows through the thermal shields at 80 K (ITER, 2026). The shields intercept heat radiating inward from the warmer outer cryostat shell; ',notice:'cyan helium circulates through the thermal-shield route.',start:6,end:4,reference:'80 K · illustrative',duration:7000},
- {title:'Inner magnetic cooling',copy:'Supercritical liquid helium circulates around the internal magnet structures. Cooling the D-shaped toroidal-field coils toward 4.5 K allows them to "a state of zero electrical resistance"(Walker, M.L., De Vries, P., et. Al, 2020)',notice:'blue-white liquid-helium beams loop around the outer coil.',start:4,end:2,reference:'4.5 K · illustrative',duration:7000}
+ {title:'Inner magnetic cooling',copy:'Supercritical liquid helium circulates around the internal magnet structures. Cooling the D-shaped toroidal-field coils toward 4.5 K allows them to "achieve a state of zero electrical resistance"(Walker, M.L., De Vries, P., et. Al, 2020)',notice:'blue-white liquid-helium beams loop around the outer coil.',start:4,end:2,reference:'4.5 K · illustrative',duration:7000}
 ];
 function el(tag,attrs,parent){const n=document.createElementNS(NS,tag);Object.entries(attrs).forEach(([k,v])=>n.setAttribute(k,v));parent.appendChild(n);return n}function rand(a,b){return a+Math.random()*(b-a)}
 const particles=[],PARTICLES=500;for(let i=0;i<PARTICLES;i++){const node=el('circle',{class:'gas-dot',r:rand(.8,1.4).toFixed(2)},gas);particles.push({node,x:rand(145,700),y:rand(115,475),vx:rand(-18,18),vy:rand(-18,18),active:false,capture:false,captureAt:Infinity,inlet:null,startX:0,startY:0})}
@@ -579,10 +579,6 @@ setStage(1);showTemperature(roomK);requestAnimationFrame(animate);
         <a href="#cite-US1">back to 1st citation</a>
         <a href="#cite-US2">back to 2nd citation</a>
 </p>
-      <hr>      
-      <br>
-      eduvids. (2026, September 18). Why superconductors actually have zero resistance [Video]. YouTube. 
-      <a href="https://www.youtube.com/watch?v=1v4onlTrkHs>link</a>
       <hr>      
       <br>
         Energy Encyclopedia (2026) Cryostat - nuclear fusion - energy encyclopedia, Energyencyclopedia.com. 
