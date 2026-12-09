@@ -49,14 +49,6 @@ body :is(h1, h2, h3, h4, p, figcaption, table, #last-updated, #totalWordCount) {
   -webkit-mask-image: linear-gradient(to bottom, #000 65%, transparent 100%);
   mask-image: linear-gradient(to bottom, #000 65%, transparent 100%);
 }
-    video {
-  transform: translate(-50%, -50%);
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  display: block;
-  margin: auto;
-}
   </style>
     <head>
   <body>
@@ -128,9 +120,18 @@ h3[id] {
 
     
   </style>
- 
   <style>
+.video-container {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
 
+.video-container video {
+  display: block;
+  width: min(800px, 100%);
+  height: auto;
+}
     p.ex1 { 
       margin-left: 100px;
       margin-right: 250px
@@ -252,7 +253,9 @@ a:hover {
         </tr>
       </table>
     <hr>
-  <video src="finished Presentation.mp4" width= "800" height="450" controls></video>
+   <div class="video-container">
+  <video src="finished Presentation.mp4" controls></video>
+</div>
   <hr>
     <h3 id="Abstract">Abstract</h3>
     <p class="ex1" id="Abstract_InText">
