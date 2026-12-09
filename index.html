@@ -10,7 +10,33 @@
   </body>
   </head>
   <style>
-  
+  body {
+  margin: 0;
+  min-height: 100vh;
+  background: transparent;
+  color: white;
+}
+
+/* Fixed background */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+
+  background-image: url("BG%20img");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+/* 40% transparent blue = 60% opaque */
+body :is(h1, h2, h3, h4, p, figcaption, table, #last-updated, #totalWordCount) {
+  background: rgba(11, 43, 71, 0.6);
+  border-radius: 6px;
+  box-sizing: border-box;
+  padding: 12px;
+}
 .banner {
   background: #0b2b47;
 }
