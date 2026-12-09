@@ -93,6 +93,7 @@ h3[id] {
 .tokamak-figure figcaption {
   margin-top: 0.5rem;
   text-align: center;
+  
     </style>
 <!style for tables>
   <style>
@@ -149,7 +150,71 @@ h3[id] {
   margin: 1rem auto;
   text-align: center;
 }
+:root {
+  --bg: #111214;
+  --panel: #1b1d20;
+  --raised: #292c30;
+  --line: #555b61;
 
+  --page: #111214;
+  --ink: #f5f5f5;
+  --muted: #c4c7ca;
+}
+
+body {
+  background-color: #111214;
+}
+
+/* Main page panels and text boxes */
+body :is(h1, h2, h3, h4, p, figcaption, table, #last-updated, #totalWordCount) {
+  background-color: rgba(20, 22, 25, 0.6);
+}
+
+/* Banner and interactive UI surfaces */
+.banner,
+.visual,
+.details,
+.notice,
+.readout,
+.temperature-panel,
+.stage-row,
+.stage-list,
+.controls,
+dialog,
+.zoom-head,
+.zoom-body {
+  background-color: #1b1d20;
+  border-color: #555b61;
+}
+
+/* Buttons and form controls */
+button,
+input,
+select,
+textarea {
+  background-color: #292c30;
+  color: #f5f5f5;
+  border-color: #666c72;
+}
+
+button:hover,
+button:focus-visible {
+  background-color: #383c41;
+}
+
+/* Neutralize blue table striping */
+tr:nth-child(even) {
+  background-color: #202226;
+}
+
+/* Keep links visible without using blue */
+a {
+  color: #d7dadd;
+}
+
+a:hover {
+  color: #ffffff;
+}
 </style>
 <body>
     <!table of contents>
